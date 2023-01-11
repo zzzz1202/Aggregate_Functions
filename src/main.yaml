@@ -63,14 +63,16 @@ $schema: Dialog
         说:
         - 先来学习怎么求和——SUM()。
         - 此函数返回特定列中值的总和。让我们看一下下面的示例。（直接运行即可）
-    - 沙盒:
-        代码:  |
+    - SQL沙盒:
+        类型: sqlite
+        数据: https://res.pandateacher.com/R8GPO8V31673409273353.sqlite3
+    
+        代码片段:  |
           -- 求亚洲（记录为**亚洲**）大陆（ **continent** ）所有国家的人口（ **population** ）的总和。
           SELECT SUM(population) 
           FROM country 
           WHERE continent='亚洲';
-        代码文件名: 例子
-        案例: SUM()
+        默认选中表名: country 
 
     - 发言:
         谁: 吴枫  
@@ -90,11 +92,13 @@ $schema: Dialog
               提示2：使用 **SUM()** 函数。
               
               参考：SELECT SUM(surfacearea) FROM country WHERE continent='欧洲';
-    - 沙盒:
-        代码:  |
+    - SQL沙盒:
+        类型: sqlite
+        数据: https://res.pandateacher.com/R8GPO8V31673409273353.sqlite3
+    
+        代码片段:  |
           -- 检索所有大陆（ **continent** ）为欧洲（表中记录是**欧洲**）的国家的表面积（ **surfacearea** ）的总和
-        代码文件名: 练习1
-        案例: SUM()
+        默认选中表名: country 
     - 发言:
         谁: 吴枫  
         说: 
@@ -111,11 +115,13 @@ $schema: Dialog
               提示2：使用 **SUM()** 函数。
               
               参考：SELECT SUM(population) FROM country WHERE region='东亚';
-    - 沙盒:
-        代码:  |
+    - SQL沙盒:
+        类型: sqlite
+        数据: https://res.pandateacher.com/R8GPO8V31673409273353.sqlite3
+    
+        代码片段:  |
           -- 索地区（ **region** ）东亚（表中记录是**东亚**）的所有国家的人口（ **population** ）总和
-        代码文件名: 练习2
-        案例: SUM()
+        默认选中表名: country 
 
     - 发言:
         谁: 吴枫  
@@ -139,12 +145,14 @@ $schema: Dialog
         - |
           🌰🌰 **例子1**：检索表单的行数。(直接运行即可)
 
-    - 沙盒:
-        代码:  |
+    - SQL沙盒:
+        类型: sqlite
+        数据: https://res.pandateacher.com/R8GPO8V31673409273353.sqlite3
+    
+        代码片段:  |
           -- 检索表单的行数
           SELECT COUNT(*) FROM country;
-        代码文件名: 例子1
-        案例: COUNT()
+        默认选中表名: country 
 
     - 发言:
         谁: 吴枫  
@@ -152,12 +160,14 @@ $schema: Dialog
         - |
           🌰🌰 **例子2**：检索地区列（ **region** ）的行数。(直接运行即可)
 
-    - 沙盒:
-        代码:  |
+    - SQL沙盒:
+        类型: sqlite
+        数据: https://res.pandateacher.com/R8GPO8V31673409273353.sqlite3
+    
+        代码片段:  |
           -- 检索地区列（ **region** ）的行数
           SELECT COUNT(region) FROM country;
-        代码文件名: 例子2
-        案例: COUNT()
+        默认选中表名: country 
 
 
     - 发言:
@@ -186,11 +196,13 @@ $schema: Dialog
               提示3：使用 **COUNT()** 函数。
 
               参考：SELECT COUNT(*) FROM country WHERE continent='亚洲' AND population>1000000;
-    - 沙盒:
-        代码:  |
+    - SQL沙盒:
+        类型: sqlite
+        数据: https://res.pandateacher.com/R8GPO8V31673409273353.sqlite3
+    
+        代码片段:  |
           -- 检索来自亚洲（表中记录是**亚洲**）大陆（ **continent** ）人口（ **population** ）超过1000000的国家的行数。
-        代码文件名: 练习1
-        案例: COUNT()
+        默认选中表名: country 
 
     - 发言:
         谁: 吴枫  
@@ -208,11 +220,13 @@ $schema: Dialog
               提示3：使用 **COUNT()** 函数。
 
               参考：SELECT COUNT(*) FROM country WHERE continent = '欧洲' or continent = '亚洲';
-    - 沙盒:
-        代码:  |
+    - SQL沙盒:
+        类型: sqlite
+        数据: https://res.pandateacher.com/R8GPO8V31673409273353.sqlite3
+    
+        代码片段:  |
           -- 检索在亚洲（表中记录是**亚洲**）和欧洲（表中记录是**欧洲**）大陆（ **continent** ）的国家数量。
-        代码文件名: 练习2
-        案例: COUNT()
+        默认选中表名: country 
 
 
     - 发言:
@@ -233,11 +247,13 @@ $schema: Dialog
 
 
               参考：SELECT COUNT(*) FROM country WHERE population IS NULL;
-    - 沙盒:
-        代码:  |
+    - SQL沙盒:
+        类型: sqlite
+        数据: https://res.pandateacher.com/R8GPO8V31673409273353.sqlite3
+    
+        代码片段:  |
           -- 检索人口（ **population** ）缺失值的数量
-        代码文件名: 练习3
-        案例: COUNT()
+        默认选中表名: country 
 
     - 发言:
         谁: 吴枫  
@@ -263,13 +279,15 @@ $schema: Dialog
         说: 
         - |
           🌰🌰 **例子1**：检索所有国家的人口（ **population** ）的平均值。
-    - 沙盒:
-        代码:  |
+    - SQL沙盒:
+        类型: sqlite
+        数据: https://res.pandateacher.com/R8GPO8V31673409273353.sqlite3
+    
+        代码片段:  |
           -- 检索所有国家的人口（ **population** ）的平均值
           SELECT AVG(population) 
           FROM country;
-        代码文件名: 例子
-        案例: AVG()
+        默认选中表名: country 
 
     - 发言:
         谁: 吴枫  
@@ -278,13 +296,15 @@ $schema: Dialog
         - |
           🌰🌰 **例子2**：分别检索所有国家的人口（ **population** ）的总和、总行数、平均值，并用总和除以总函数。（直接运行代码即可）
 
-    - 沙盒:
-        代码:  |
+    - SQL沙盒:
+        类型: sqlite
+        数据: https://res.pandateacher.com/R8GPO8V31673409273353.sqlite3
+    
+        代码片段:  |
           -- 检索所有国家的人口（ **population** ）的平均值
           SELECT SUM(population),COUNT(*),AVG(population),SUM(population)/COUNT(*)
           FROM country;
-        代码文件名: 例子
-        案例: AVG()
+        默认选中表名: country 
     - 发言:
         谁: 吴枫  
         说:
@@ -311,11 +331,13 @@ $schema: Dialog
               提示2：使用 **AVG()** 语句。
 
               参考：SELECT AVG(population) FROM country WHERE population < 10000000;
-    - 沙盒:
-        代码:  |
+    - SQL沙盒:
+        类型: sqlite
+        数据: https://res.pandateacher.com/R8GPO8V31673409273353.sqlite3
+    
+        代码片段:  |
           -- 检索人口（ **population** ）少于10000000的国家的人口平均值。
-        代码文件名: 练习1
-        案例: AVG()
+        默认选中表名: country 
 
     - 发言:
         谁: 吴枫  
@@ -331,11 +353,13 @@ $schema: Dialog
               提示1：使用 **AVG()** 函数。
 
               参考：SELECT AVG(surfacearea) FROM country;
-    - 沙盒:
-        代码:  |
+    - SQL沙盒:
+        类型: sqlite
+        数据: https://res.pandateacher.com/R8GPO8V31673409273353.sqlite3
+    
+        代码片段:  |
           -- 检索所有国家的平均国家面积（ **surfacearea** ）
-        代码文件名: 练习2
-        案例: AVG()
+        默认选中表名: country 
 
 
     - 发言:
@@ -353,11 +377,13 @@ $schema: Dialog
               提示2：使用 **AVG()** 语句。
 
               参考：SELECT AVG(surfacearea) FROM country WHERE surfacearea>300000;
-    - 沙盒:
-        代码:  |
+    - SQL沙盒:
+        类型: sqlite
+        数据: https://res.pandateacher.com/R8GPO8V31673409273353.sqlite3
+    
+        代码片段:  |
           -- 检索国家面积（ **surfacearea** ）大于300000的国家的面积平均值
-        代码文件名: 练习3
-        案例: AVG()
+        默认选中表名: country 
 
     - 发言:
         谁: 吴枫  
@@ -374,12 +400,14 @@ $schema: Dialog
         - 接下来，我们再来看看如何求某列的最大值和最小值。
         - 来看个例子吧。（直接运行即可）
 
-    - 沙盒:
-        代码:  |
+    - SQL沙盒:
+        类型: sqlite
+        数据: https://res.pandateacher.com/R8GPO8V31673409273353.sqlite3
+    
+        代码片段:  |
           -- 检索表中最大的人口值和最小的人口值
           SELECT MAX(population),MIN(population) FROM country;
-        代码文件名: 例子
-        案例: MAX() 和 MIN()
+        默认选中表名: country 
 
     - 发言:
         谁: 吴枫  
@@ -402,11 +430,13 @@ $schema: Dialog
               提示2：使用 **MIN()** 函数。
 
               参考：SELECT MAX(surfacearea),MIN(surfacearea) FROM country;
-    - 沙盒:
-        代码:  |
+    - SQL沙盒:
+        类型: sqlite
+        数据: https://res.pandateacher.com/R8GPO8V31673409273353.sqlite3
+    
+        代码片段:  |
           -- 检索检索国家面积（ **surfacearea** ）的最大值和最小值。
-        代码文件名: 练习1
-        案例: MAX() 和 MIN()
+        默认选中表名: country 
 
 
 
@@ -425,11 +455,13 @@ $schema: Dialog
               提示2：使用 **MIN()** 函数。
 
               参考：SELECT MIN(surfacearea) FROM country WHERE surfacearea>1000000;
-    - 沙盒:
-        代码:  |
+    - SQL沙盒:
+        类型: sqlite
+        数据: https://res.pandateacher.com/R8GPO8V31673409273353.sqlite3
+    
+        代码片段:  |
           -- 检索国家面积（ **surfacearea** ）大于1000000的最小值
-        代码文件名: 练习2
-        案例: MAX() 和 MIN()
+        默认选中表名: country 
 
 
     - 撒花: 
