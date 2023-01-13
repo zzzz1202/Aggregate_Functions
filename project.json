@@ -1,15 +1,15 @@
 {
-  "input": "src",
+  "name": "Aggregate_Functions",
+  "description": "聚合函数",
+  "version": "0.0.1",
   "main": "main",
+  "input": "src",
+  "output": "out",
   "schema": {
     "url": "https://cleword.cn/modelling/surfer/schema"
   },
   "system": {
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
-  },
-  "version": "0.0.1",
-  "output": "out",
-  "name": "对话式课程",
-  "description": "聚合函数"
+  }
 }
